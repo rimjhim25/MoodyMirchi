@@ -1,0 +1,377 @@
+/* =========================
+   FINAL CTA SECTION
+========================= */
+
+.final-cta-section {
+    position: relative;
+    isolation: isolate;
+    background-color: var(--roasted-espresso);
+    color: var(--malai-cream);
+    padding: 55px 6%;
+    overflow: hidden;
+}
+
+.final-cta-container {
+    position: relative;
+    z-index: 1;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* =========================
+   DECORATIVE BACKGROUND
+========================= */
+
+.cta-background-text {
+    position: absolute;
+    bottom: -8%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: var(--font-heading);
+    font-size: clamp(180px, 32vw, 550px);
+    font-weight: 600;
+    font-style: italic;
+    line-height: 0.9;
+    letter-spacing: -0.07em;
+    white-space: nowrap;
+    color: var(--malai-cream);
+    opacity: 0.035;
+    pointer-events: none;
+    z-index: -1;
+    user-select: none;
+}
+
+.cta-sparkle {
+    position: absolute;
+    color: var(--nimbu-zest);
+    pointer-events: none;
+    opacity: 0.7;
+    animation: ctaFloat 5s ease-in-out infinite;
+}
+
+.cta-sparkle-one {
+    top: 30%;
+    left: 9%;
+}
+
+.cta-sparkle-two {
+    bottom: 25%;
+    right: 10%;
+    animation-delay: 1.5s;
+}
+
+@keyframes ctaFloat {
+
+    0%,
+    100% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-12px) rotate(10deg);
+    }
+}
+
+/* =========================
+   SECTION HEADER
+========================= */
+
+.final-cta-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(253, 248, 242, 0.25);
+}
+
+.final-cta-header span {
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    color: var(--nimbu-zest);
+}
+
+.final-cta-header svg {
+    color: var(--nimbu-zest);
+    flex-shrink: 0;
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.final-cta-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 90px 0;
+}
+
+.cta-mini-label {
+    display: inline-block;
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    border: 1px solid rgba(253, 248, 242, 0.4);
+    border-radius: 50px;
+    padding: 9px 18px;
+    margin-bottom: 30px;
+}
+
+.final-cta-content h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(44px, 6.5vw, 95px);
+    font-weight: 600;
+    line-height: 1.08;
+    letter-spacing: -0.045em;
+    margin: 0 0 28px;
+}
+
+.final-cta-content h2 span {
+    display: block;
+    color: var(--nimbu-zest);
+    font-style: italic;
+}
+
+.final-cta-content p {
+    max-width: 520px;
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.8;
+    color: rgba(253, 248, 242, 0.85);
+    margin: 0 0 35px;
+}
+
+/* =========================
+   CTA BUTTON
+========================= */
+
+.final-cta-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    background-color: var(--nimbu-zest);
+    color: var(--roasted-espresso);
+    border: 1.5px solid var(--nimbu-zest);
+    box-shadow: 5px 5px 0 var(--malai-cream);
+    padding: 18px 30px;
+    font-family: var(--font-body);
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.final-cta-button:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 8px 8px 0 var(--malai-cream);
+}
+
+.final-cta-button:active {
+    transform: translate(5px, 5px);
+    box-shadow: none;
+}
+
+.final-cta-button:focus-visible {
+    outline: 3px solid var(--malai-cream);
+    outline-offset: 7px;
+}
+
+/* Small Note */
+
+.final-cta-note {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 25px;
+    font-family: var(--font-body);
+    font-size: 12px;
+    color: rgba(253, 248, 242, 0.8);
+}
+
+.final-cta-note svg {
+    color: var(--nimbu-zest);
+    flex-shrink: 0;
+}
+
+/* =========================
+   BOTTOM BRAND VALUES
+========================= */
+
+.final-cta-values {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    border-top: 1px solid rgba(253, 248, 242, 0.25);
+    padding-top: 25px;
+}
+
+.final-cta-values span {
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+
+.final-cta-values span:nth-child(even) {
+    color: var(--nimbu-zest);
+}
+
+/* =========================
+   TABLET RESPONSIVENESS
+========================= */
+
+@media (max-width: 1024px) {
+
+    .final-cta-section {
+        padding: 45px 5%;
+    }
+
+    .final-cta-content {
+        padding: 70px 0;
+    }
+
+    .final-cta-content h2 {
+        font-size: clamp(42px, 6.5vw, 72px);
+    }
+
+    .cta-sparkle-one {
+        left: 3%;
+        width: 45px;
+    }
+
+    .cta-sparkle-two {
+        right: 3%;
+        width: 35px;
+    }
+}
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 768px) {
+
+    .final-cta-section {
+        padding: 30px 5%;
+    }
+
+    .final-cta-header span {
+        font-size: 10px;
+        letter-spacing: 1.2px;
+    }
+
+    .final-cta-content {
+        padding: 55px 0;
+    }
+
+    .cta-mini-label {
+        font-size: 9px;
+        letter-spacing: 1px;
+        padding: 8px 14px;
+        margin-bottom: 24px;
+    }
+
+    .final-cta-content h2 {
+        font-size: clamp(36px, 8.5vw, 58px);
+        margin-bottom: 22px;
+    }
+
+    .final-cta-content p {
+        font-size: 15px;
+        margin-bottom: 28px;
+    }
+
+    .final-cta-button {
+        font-size: 14px;
+        padding: 15px 22px;
+        gap: 12px;
+    }
+
+    .final-cta-note {
+        font-size: 11px;
+    }
+
+    .cta-sparkle-one {
+        top: 17%;
+        left: 3%;
+        width: 25px;
+        opacity: 0.35;
+    }
+
+    .cta-sparkle-two {
+        bottom: 18%;
+        right: 3%;
+        width: 25px;
+        opacity: 0.35;
+    }
+
+    .final-cta-values {
+        gap: 12px;
+        padding-top: 20px;
+    }
+
+    .final-cta-values span {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .cta-background-text {
+        font-size: 45vw;
+        bottom: 5%;
+    }
+}
+
+/* Small Mobile */
+
+@media (max-width: 380px) {
+
+    .final-cta-content h2 {
+        font-size: 34px;
+    }
+
+    .final-cta-button {
+        width: 100%;
+        max-width: 260px;
+        box-sizing: border-box;
+    }
+
+    .final-cta-values {
+        gap: 8px;
+    }
+
+    .final-cta-values span {
+        font-size: 9px;
+    }
+}
+
+/* =========================
+   REDUCED MOTION
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .cta-sparkle {
+        animation: none;
+    }
+
+    .final-cta-button {
+        transition: none;
+    }
+
+    .final-cta-button:hover,
+    .final-cta-button:active {
+        transform: none;
+    }
+}

@@ -1,0 +1,371 @@
+/* =========================
+   WHY MOODYMIRCHI SECTION
+========================= */
+
+.why-section {
+    background-color: var(--malai-cream);
+    color: var(--roasted-espresso);
+    padding: 90px 6%;
+    overflow: hidden;
+    scroll-margin-top: 140px;
+}
+
+.why-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* =========================
+   SECTION HEADER
+========================= */
+
+.why-header {
+    max-width: 950px;
+    margin-bottom: 50px;
+}
+
+.why-eyebrow {
+    display: inline-block;
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    color: var(--guntur-scarlet);
+    margin-bottom: 20px;
+}
+
+.why-header h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(44px, 5.5vw, 80px);
+    font-weight: 600;
+    line-height: 1.08;
+    letter-spacing: -0.045em;
+    margin: 0 0 22px;
+}
+
+.why-header h2 span {
+    display: block;
+    font-style: italic;
+    color: var(--guntur-scarlet);
+}
+
+.why-header p {
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.75;
+    max-width: 650px;
+    margin: 0;
+}
+
+/* =========================
+   COMPARISON LAYOUT
+========================= */
+
+.why-comparison {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.why-column {
+    padding: 35px;
+    border: 1.5px solid var(--roasted-espresso);
+    border-radius: 18px;
+    box-sizing: border-box;
+    min-width: 0;
+}
+
+.why-usual {
+    background-color: #F0E9DF;
+}
+
+.why-moody {
+    background-color: #E8EEDC;
+    box-shadow: 5px 5px 0 var(--roasted-espresso);
+}
+
+/* Column Heading */
+
+.why-column-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.why-column-top svg {
+    color: var(--guntur-scarlet);
+    flex-shrink: 0;
+}
+
+.why-column-label {
+    display: block;
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    line-height: 1.5;
+}
+
+.why-column h3 {
+    font-family: var(--font-heading);
+    font-size: clamp(28px, 3vw, 44px);
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    line-height: 1.2;
+    margin: 18px 0 28px;
+}
+
+.why-moody h3 {
+    font-style: italic;
+}
+
+/* =========================
+   COMPARISON LIST
+========================= */
+
+.why-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.why-list li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 0;
+    border-top: 1px solid rgba(43, 27, 23, 0.18);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.why-list li svg {
+    flex-shrink: 0;
+}
+
+.why-usual .why-list li {
+    color: #62564E;
+}
+
+.why-usual .why-list li svg {
+    color: #897D70;
+}
+
+.why-moody .why-list li svg {
+    color: #416B32;
+}
+
+.why-moody .why-list li {
+    font-weight: 500;
+    transition: padding-left 0.25s ease;
+}
+
+.why-moody .why-list li:hover {
+    padding-left: 8px;
+}
+
+/* =========================
+   BRAND STATEMENT
+========================= */
+
+.why-statement {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background-color: var(--nimbu-zest);
+    border: 1.5px solid var(--roasted-espresso);
+    border-radius: 12px;
+    padding: 30px 35px;
+    margin-top: 35px;
+    overflow: hidden;
+}
+
+.why-heart {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    height: 70px;
+    border: 1.5px solid var(--roasted-espresso);
+    border-radius: 50%;
+    background-color: var(--malai-cream);
+    flex-shrink: 0;
+    transform: rotate(-10deg);
+}
+
+.why-statement-text {
+    position: relative;
+    z-index: 1;
+    flex: 1;
+    min-width: 0;
+}
+
+.why-statement h3 {
+    font-family: var(--font-heading);
+    font-size: clamp(24px, 3vw, 38px);
+    font-weight: 600;
+    font-style: italic;
+    line-height: 1.2;
+    margin: 0 0 10px;
+}
+
+.why-statement p {
+    font-family: var(--font-body);
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.why-decoration {
+    font-size: 85px;
+    line-height: 1;
+    color: var(--roasted-espresso);
+    opacity: 0.15;
+    flex-shrink: 0;
+}
+
+/* =========================
+   TABLET RESPONSIVENESS
+========================= */
+
+@media (max-width: 1024px) {
+
+    .why-section {
+        padding: 65px 5%;
+    }
+
+    .why-comparison {
+        gap: 20px;
+    }
+
+    .why-column {
+        padding: 25px;
+    }
+
+    .why-column h3 {
+        font-size: 32px;
+    }
+
+    .why-list li {
+        font-size: 14px;
+        gap: 12px;
+    }
+
+    .why-statement {
+        padding: 25px;
+    }
+}
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 768px) {
+
+    .why-section {
+        padding: 50px 5%;
+        scroll-margin-top: 110px;
+    }
+
+    .why-header {
+        margin-bottom: 30px;
+    }
+
+    .why-eyebrow {
+        font-size: 10px;
+        letter-spacing: 1.2px;
+    }
+
+    .why-header h2 {
+        font-size: clamp(36px, 8vw, 55px);
+    }
+
+    .why-header p {
+        font-size: 15px;
+    }
+
+    .why-comparison {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .why-column {
+        padding: 24px;
+        border-radius: 14px;
+    }
+
+    .why-column h3 {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+
+    .why-list li {
+        padding: 17px 0;
+        font-size: 14px;
+    }
+
+    .why-statement {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 24px;
+        gap: 18px;
+        margin-top: 28px;
+    }
+
+    .why-heart {
+        width: 55px;
+        height: 55px;
+    }
+
+    .why-statement h3 {
+        font-size: 28px;
+    }
+
+    .why-decoration {
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        font-size: 70px;
+    }
+}
+
+/* Small Mobile */
+
+@media (max-width: 380px) {
+
+    .why-header h2 {
+        font-size: 34px;
+    }
+
+    .why-column {
+        padding: 20px;
+    }
+
+    .why-column h3 {
+        font-size: 28px;
+    }
+
+    .why-statement h3 {
+        font-size: 25px;
+    }
+
+    .why-column-label {
+        font-size: 10px;
+    }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .why-moody .why-list li {
+        transition: none;
+    }
+
+    .why-moody .why-list li:hover {
+        padding-left: 0;
+    }
+}

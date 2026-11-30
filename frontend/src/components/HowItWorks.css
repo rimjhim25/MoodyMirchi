@@ -1,0 +1,403 @@
+/* =========================
+   HOW IT WORKS SECTION
+========================= */
+
+.how-section {
+    background-color: #E8EEDC;
+    color: var(--roasted-espresso);
+    padding: 90px 6%;
+    overflow: hidden;
+    scroll-margin-top: 140px;
+}
+
+.how-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* =========================
+   SECTION HEADER
+========================= */
+
+.how-header {
+    max-width: 850px;
+    margin: 0 auto 65px;
+    text-align: center;
+}
+
+.how-eyebrow {
+    display: inline-block;
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    color: var(--guntur-scarlet);
+    margin-bottom: 20px;
+}
+
+.how-header h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(44px, 5.5vw, 80px);
+    font-weight: 600;
+    line-height: 1.08;
+    letter-spacing: -0.045em;
+    margin: 0 0 22px;
+}
+
+.how-header h2 span {
+    display: block;
+    font-style: italic;
+    color: var(--guntur-scarlet);
+}
+
+.how-header p {
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.7;
+    max-width: 580px;
+    margin: 0 auto;
+}
+
+/* =========================
+   THREE STEP LAYOUT
+========================= */
+
+.how-steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 60px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.how-step {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-width: 0;
+}
+
+/* =========================
+   STEP ILLUSTRATIONS
+========================= */
+
+.how-illustration {
+    position: relative;
+    width: 210px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 1.5px solid var(--roasted-espresso);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+    box-sizing: border-box;
+}
+
+.how-cream {
+    background-color: var(--malai-cream);
+}
+
+.how-yellow {
+    background-color: var(--nimbu-zest);
+}
+
+/* Oversized Step Number */
+
+.how-number {
+    position: absolute;
+    top: -15px;
+    left: -12px;
+    font-family: var(--font-heading);
+    font-size: 48px;
+    font-weight: 600;
+    font-style: italic;
+    line-height: 1;
+    color: var(--guntur-scarlet);
+    z-index: 2;
+}
+
+/* Central Icon */
+
+.how-icon {
+    width: 125px;
+    height: 125px;
+    background-color: var(--kaccha-aam);
+    border: 1.5px solid var(--roasted-espresso);
+    border-radius: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(-9deg);
+    box-shadow: 5px 5px 0 var(--roasted-espresso);
+    transition: transform 0.3s ease;
+}
+
+.how-yellow .how-icon {
+    background-color: var(--malai-cream);
+    transform: rotate(8deg);
+}
+
+.how-step:hover .how-icon {
+    transform: rotate(0deg) translateY(-5px);
+}
+
+/* Decorative Sparkle */
+
+.how-sparkle {
+    position: absolute;
+    bottom: 10px;
+    right: -8px;
+    color: var(--guntur-scarlet);
+}
+
+/* Connecting Arrow */
+
+.how-connector {
+    position: absolute;
+    top: 90px;
+    right: -46px;
+    color: var(--roasted-espresso);
+    opacity: 0.6;
+}
+
+/* =========================
+   STEP CONTENT
+========================= */
+
+.how-step h3 {
+    font-family: var(--font-heading);
+    font-size: clamp(26px, 2.5vw, 36px);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+    margin: 0 0 15px;
+}
+
+.how-step p {
+    font-family: var(--font-body);
+    font-size: 15px;
+    line-height: 1.75;
+    max-width: 320px;
+    margin: 0;
+}
+
+/* =========================
+   BOTTOM CTA
+========================= */
+
+.how-bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border-top: 1px solid rgba(43, 27, 23, 0.25);
+    margin-top: 65px;
+    padding-top: 40px;
+}
+
+.how-bottom p {
+    font-family: var(--font-heading);
+    font-size: clamp(24px, 3vw, 38px);
+    font-weight: 600;
+    font-style: italic;
+    margin: 0 0 25px;
+}
+
+.how-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background-color: var(--nimbu-zest);
+    color: var(--roasted-espresso);
+    border: 1.5px solid var(--roasted-espresso);
+    box-shadow: 4px 4px 0 var(--roasted-espresso);
+    padding: 16px 26px;
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.how-cta:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 7px 7px 0 var(--roasted-espresso);
+}
+
+.how-cta:active {
+    transform: translate(4px, 4px);
+    box-shadow: none;
+}
+
+.how-cta:focus-visible {
+    outline: 3px solid var(--roasted-espresso);
+    outline-offset: 6px;
+}
+
+.how-bottom small {
+    font-family: var(--font-body);
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+/* =========================
+   TABLET RESPONSIVENESS
+========================= */
+
+@media (max-width: 1024px) {
+
+    .how-section {
+        padding: 65px 5%;
+    }
+
+    .how-header {
+        margin-bottom: 50px;
+    }
+
+    .how-steps {
+        gap: 35px;
+    }
+
+    .how-illustration {
+        width: 165px;
+    }
+
+    .how-icon {
+        width: 100px;
+        height: 100px;
+    }
+
+    .how-icon svg {
+        width: 58px;
+        height: 58px;
+    }
+
+    .how-number {
+        font-size: 40px;
+    }
+
+    .how-connector {
+        right: -30px;
+        top: 70px;
+        width: 25px;
+    }
+
+    .how-step h3 {
+        font-size: 26px;
+    }
+
+    .how-step p {
+        font-size: 14px;
+    }
+}
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 768px) {
+
+    .how-section {
+        padding: 50px 5%;
+        scroll-margin-top: 110px;
+    }
+
+    .how-header {
+        margin-bottom: 45px;
+    }
+
+    .how-eyebrow {
+        font-size: 10px;
+        letter-spacing: 1.2px;
+    }
+
+    .how-header h2 {
+        font-size: clamp(36px, 8vw, 55px);
+    }
+
+    .how-header p {
+        font-size: 15px;
+    }
+
+    .how-steps {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 65px;
+    }
+
+    .how-illustration {
+        width: 180px;
+        margin-bottom: 24px;
+    }
+
+    .how-step h3 {
+        font-size: 30px;
+    }
+
+    .how-step p {
+        max-width: 350px;
+        font-size: 14px;
+    }
+
+    .how-connector {
+        top: auto;
+        bottom: -47px;
+        right: 50%;
+        transform: translateX(50%) rotate(90deg);
+    }
+
+    .how-bottom {
+        margin-top: 45px;
+        padding-top: 30px;
+    }
+
+    .how-cta {
+        padding: 14px 20px;
+        font-size: 14px;
+    }
+}
+
+/* Small Mobile */
+
+@media (max-width: 380px) {
+
+    .how-header h2 {
+        font-size: 34px;
+    }
+
+    .how-illustration {
+        width: 155px;
+    }
+
+    .how-step h3 {
+        font-size: 27px;
+    }
+
+    .how-bottom p {
+        font-size: 24px;
+    }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .how-icon,
+    .how-cta {
+        transition: none;
+    }
+
+    .how-step:hover .how-icon {
+        transform: none;
+    }
+
+    .how-cta:hover,
+    .how-cta:active {
+        transform: none;
+    }
+}

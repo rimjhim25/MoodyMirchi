@@ -1,0 +1,360 @@
+/* =========================
+   FEATURES SECTION
+========================= */
+
+.features-section {
+    background-color: var(--malai-cream);
+    color: var(--roasted-espresso);
+    padding: 90px 6%;
+    scroll-margin-top: 140px;
+}
+
+.features-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Section Header */
+
+.features-header {
+    max-width: 850px;
+    margin-bottom: 50px;
+}
+
+.features-eyebrow {
+    display: inline-block;
+    color: var(--guntur-scarlet);
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.features-header h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(42px, 5vw, 76px);
+    font-weight: 600;
+    line-height: 1.08;
+    letter-spacing: -0.045em;
+    margin: 0 0 20px;
+}
+
+.features-header h2 span {
+    display: block;
+    font-style: italic;
+    color: var(--guntur-scarlet);
+}
+
+.features-header p {
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* =========================
+   BENTO GRID
+========================= */
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.feature-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 260px;
+    padding: 30px;
+    border: 1.5px solid var(--roasted-espresso);
+    border-radius: 18px;
+    box-sizing: border-box;
+    overflow: hidden;
+    transition: box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    box-shadow: 5px 5px 0 var(--roasted-espresso);
+}
+
+.feature-wide {
+    grid-column: span 2;
+}
+
+.feature-full {
+    grid-column: span 3;
+    min-height: 200px;
+}
+
+/* =========================
+   CARD COLOUR THEMES
+========================= */
+
+.feature-pistachio {
+    background-color: #E8EEDC;
+}
+
+.feature-yellow {
+    background-color: var(--nimbu-zest);
+}
+
+.feature-cream {
+    background-color: var(--malai-cream);
+}
+
+.feature-peach {
+    background-color: #F5DED6;
+}
+
+.feature-espresso {
+    background-color: var(--roasted-espresso);
+    color: var(--malai-cream);
+}
+
+/* =========================
+   CARD CONTENT
+========================= */
+
+.feature-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 28px;
+}
+
+.feature-icon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid currentColor;
+    border-radius: 50%;
+}
+
+.feature-arrow {
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover .feature-arrow {
+    transform: translate(3px, -3px);
+}
+
+.feature-card-content h3 {
+    font-family: var(--font-heading);
+    font-size: clamp(25px, 2.5vw, 38px);
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -0.025em;
+    margin: 0 0 14px;
+}
+
+.feature-card-content p {
+    font-family: var(--font-body);
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0;
+    max-width: 500px;
+}
+
+.feature-espresso .feature-icon,
+.feature-espresso .feature-arrow {
+    color: var(--nimbu-zest);
+}
+
+/* =========================
+   MOOD CHECK PREVIEW
+========================= */
+
+.feature-moods {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: auto;
+    padding-top: 30px;
+}
+
+.feature-moods span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background-color: var(--malai-cream);
+    border: 1px solid var(--roasted-espresso);
+    font-size: 28px;
+    transition: transform 0.25s ease;
+}
+
+.feature-moods span:hover {
+    transform: translateY(-5px) rotate(-8deg);
+}
+
+/* =========================
+   ROUTINE PREVIEW
+========================= */
+
+.routine-preview {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 25px;
+}
+
+.routine-preview div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 15px;
+    background-color: var(--malai-cream);
+    border: 1px solid var(--roasted-espresso);
+    border-radius: 8px;
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1024px) {
+
+    .features-section {
+        padding: 65px 5%;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .feature-wide,
+    .feature-full {
+        grid-column: span 2;
+    }
+
+    .feature-card {
+        padding: 25px;
+    }
+
+    .feature-card-content h3 {
+        font-size: 30px;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+    .features-section {
+        padding: 50px 5%;
+        scroll-margin-top: 110px;
+    }
+
+    .features-header {
+        margin-bottom: 30px;
+    }
+
+    .features-eyebrow {
+        font-size: 10px;
+        letter-spacing: 1.2px;
+    }
+
+    .features-header h2 {
+        font-size: clamp(36px, 8vw, 55px);
+    }
+
+    .features-header p {
+        font-size: 15px;
+    }
+
+    .features-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .feature-wide,
+    .feature-full {
+        grid-column: span 1;
+    }
+
+    .feature-card {
+        padding: 24px;
+        min-height: 220px;
+        border-radius: 14px;
+    }
+
+    .feature-card-top {
+        margin-bottom: 20px;
+    }
+
+    .feature-icon {
+        width: 50px;
+        height: 50px;
+    }
+
+    .feature-card-content h3 {
+        font-size: 29px;
+    }
+
+    .feature-card-content p {
+        font-size: 14px;
+    }
+
+    .feature-moods {
+        gap: 10px;
+    }
+
+    .feature-moods span {
+        width: 46px;
+        height: 46px;
+        font-size: 23px;
+    }
+}
+
+/* Small Mobile */
+
+@media (max-width: 380px) {
+
+    .feature-card {
+        padding: 20px;
+    }
+
+    .features-header h2 {
+        font-size: 34px;
+    }
+
+    .feature-moods {
+        gap: 8px;
+    }
+
+    .feature-moods span {
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+    }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .feature-card,
+    .feature-arrow,
+    .feature-moods span {
+        transition: none;
+    }
+
+    .feature-card:hover .feature-arrow,
+    .feature-moods span:hover {
+        transform: none;
+    }
+}

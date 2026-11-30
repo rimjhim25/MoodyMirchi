@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Fraunces:ital,wght@0,600;1,600&display=swap');
+
+:root {
+  /* MoodyMirchi Colour Palette */
+
+  --malai-cream: #FDF8F2;
+  --guntur-scarlet: #D90429;
+  --nimbu-zest: #F7E733;
+  --kaccha-aam: #7FB069;
+  --roasted-espresso: #2B1B17;
+
+  /* Typography */
+
+  --font-heading: 'Fraunces', serif;
+  --font-body: 'DM Sans', sans-serif;
+
+  /* Design Elements */
+
+  --border: 1.5px solid var(--roasted-espresso);
+  --shadow: 4px 4px 0px var(--roasted-espresso);
+}
+
+/* Global Reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--malai-cream);
+  color: var(--roasted-espresso);
+  font-family: var(--font-body);
+  font-weight: 400;
+  min-width: 320px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+::selection {
+  background-color: var(--nimbu-zest);
+  color: var(--roasted-espresso);
+}

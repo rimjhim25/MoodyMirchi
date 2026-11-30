@@ -1,0 +1,498 @@
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero-section {
+    background-color: var(--malai-cream);
+    color: var(--roasted-espresso);
+    overflow: hidden;
+}
+
+.hero-container {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    align-items: center;
+    gap: 60px;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 65px 6%;
+    min-height: 650px;
+    box-sizing: border-box;
+}
+
+/* =========================
+   LEFT CONTENT
+========================= */
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+}
+
+.hero-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    color: var(--guntur-scarlet);
+    margin-bottom: 25px;
+}
+
+.hero-heading {
+    font-family: var(--font-heading);
+    font-size: clamp(48px, 6.3vw, 100px);
+    font-weight: 600;
+    line-height: 1.02;
+    letter-spacing: -0.055em;
+    margin: 0 0 28px;
+}
+
+.hero-heading span {
+    display: block;
+    font-style: italic;
+    color: var(--guntur-scarlet);
+}
+
+.hero-description {
+    max-width: 490px;
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 0 0 32px;
+}
+
+/* =========================
+   HERO BUTTONS
+========================= */
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.hero-primary-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 17px 25px;
+    background-color: var(--guntur-scarlet);
+    color: var(--malai-cream);
+    border: 1.5px solid var(--roasted-espresso);
+    box-shadow: 4px 4px 0 var(--roasted-espresso);
+    text-decoration: none;
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-weight: 500;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.hero-primary-btn:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 7px 7px 0 var(--roasted-espresso);
+}
+
+.hero-primary-btn:active {
+    transform: translate(4px, 4px);
+    box-shadow: none;
+}
+
+.hero-secondary-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--roasted-espresso);
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    border-bottom: 1px solid currentColor;
+    padding-bottom: 5px;
+    transition: color 0.2s;
+}
+
+.hero-secondary-btn:hover {
+    color: var(--guntur-scarlet);
+}
+
+.hero-note {
+    font-family: var(--font-body);
+    font-size: 12px;
+    margin-top: 28px;
+    opacity: 0.8;
+}
+
+/* =========================
+   RIGHT VISUAL
+========================= */
+
+.hero-visual {
+    position: relative;
+    isolation: isolate;
+    min-height: 520px;
+    background-color: var(--nimbu-zest);
+    border: 1.5px solid var(--roasted-espresso);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-oval {
+    position: absolute;
+    width: 70%;
+    height: 78%;
+    border-radius: 50%;
+    background-color: var(--kaccha-aam);
+    transform: rotate(-15deg);
+    z-index: -1;
+}
+
+/* =========================
+   PRODUCT ILLUSTRATION
+========================= */
+
+.product-wrapper {
+    position: relative;
+    z-index: 2;
+}
+
+.product-bottle {
+    width: 170px;
+    transform: rotate(-12deg);
+    filter: drop-shadow(12px 15px 0 rgba(43, 27, 23, 0.12));
+}
+
+.bottle-cap {
+    width: 95px;
+    height: 65px;
+    background-color: var(--guntur-scarlet);
+    border: 2px solid var(--roasted-espresso);
+    border-radius: 8px 8px 2px 2px;
+    margin: 0 auto -2px;
+    box-sizing: border-box;
+}
+
+.bottle-body {
+    height: 270px;
+    background-color: var(--malai-cream);
+    border: 2px solid var(--roasted-espresso);
+    border-radius: 35px 35px 25px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.bottle-label {
+    width: 100%;
+    background-color: var(--guntur-scarlet);
+    color: var(--malai-cream);
+    padding: 25px 10px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.bottle-label h2 {
+    font-family: var(--font-heading);
+    font-size: 26px;
+    line-height: 1;
+    margin: 0;
+}
+
+.bottle-label h2 span {
+    display: block;
+    font-style: italic;
+}
+
+.bottle-divider {
+    width: 45%;
+    height: 1px;
+    background-color: var(--malai-cream);
+    margin: 15px auto;
+}
+
+.bottle-label p {
+    font-size: 9px;
+    letter-spacing: 1px;
+    margin: 0 0 8px;
+}
+
+.bottle-label small {
+    font-size: 9px;
+}
+
+/* =========================
+   DECORATIVE STICKERS
+========================= */
+
+.hero-sticker {
+    position: absolute;
+    z-index: 3;
+    border: 1.5px solid var(--roasted-espresso);
+    font-family: var(--font-body);
+    text-align: center;
+    box-shadow: 3px 3px 0 var(--roasted-espresso);
+}
+
+.round-sticker {
+    top: 7%;
+    right: 6%;
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    background-color: var(--guntur-scarlet);
+    color: var(--malai-cream);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 11px;
+    font-weight: 500;
+    transform: rotate(12deg);
+}
+
+.round-sticker span {
+    font-family: var(--font-heading);
+    font-size: 26px;
+}
+
+.quote-sticker {
+    bottom: 8%;
+    left: 4%;
+    background-color: var(--malai-cream);
+    padding: 14px 18px;
+    font-size: 11px;
+    transform: rotate(-8deg);
+}
+
+.quote-sticker strong {
+    display: block;
+    color: var(--guntur-scarlet);
+    font-size: 14px;
+}
+
+.hero-sparkle {
+    position: absolute;
+    color: var(--guntur-scarlet);
+    font-size: 60px;
+    line-height: 1;
+}
+
+.sparkle-one {
+    top: 12%;
+    left: 8%;
+}
+
+.sparkle-two {
+    bottom: 12%;
+    right: 8%;
+}
+
+/* =========================
+   MARQUEE
+========================= */
+
+.hero-marquee {
+    overflow: hidden;
+    background-color: var(--guntur-scarlet);
+    color: var(--malai-cream);
+    border-top: 1.5px solid var(--roasted-espresso);
+    border-bottom: 1.5px solid var(--roasted-espresso);
+    padding: 16px 0;
+}
+
+.marquee-track {
+    display: flex;
+    width: max-content;
+    animation: marquee-scroll 22s linear infinite;
+}
+
+.marquee-group {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding-right: 30px;
+    flex-shrink: 0;
+}
+
+.marquee-group span {
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+@keyframes marquee-scroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* =========================
+   TABLET RESPONSIVENESS
+========================= */
+
+@media (max-width: 1024px) {
+
+    .hero-container {
+        gap: 35px;
+        padding: 45px 5%;
+        min-height: auto;
+    }
+
+    .hero-heading {
+        font-size: clamp(42px, 6vw, 70px);
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .hero-visual {
+        min-height: 450px;
+    }
+
+    .product-bottle {
+        width: 145px;
+    }
+
+    .bottle-body {
+        height: 230px;
+    }
+
+    .round-sticker {
+        width: 95px;
+        height: 95px;
+    }
+}
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 768px) {
+
+    .hero-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 45px 5% 35px;
+    }
+
+    .hero-heading {
+        font-size: clamp(44px, 10vw, 75px);
+        margin-bottom: 20px;
+    }
+
+    .hero-eyebrow {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+        margin-bottom: 18px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+        line-height: 1.7;
+        margin-bottom: 25px;
+    }
+
+    .hero-actions {
+        gap: 20px;
+    }
+
+    .hero-primary-btn {
+        padding: 14px 18px;
+        font-size: 13px;
+    }
+
+    .hero-note {
+        margin-top: 22px;
+    }
+
+    .hero-visual {
+        min-height: 420px;
+    }
+
+    .hero-sparkle {
+        font-size: 45px;
+    }
+
+    .marquee-group span {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .hero-heading {
+        font-size: 40px;
+    }
+
+    .hero-actions {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .hero-visual {
+        min-height: 360px;
+    }
+
+    .product-bottle {
+        width: 125px;
+    }
+
+    .bottle-body {
+        height: 200px;
+    }
+
+    .bottle-cap {
+        width: 70px;
+        height: 45px;
+    }
+
+    .round-sticker {
+        width: 80px;
+        height: 80px;
+        font-size: 9px;
+    }
+
+    .quote-sticker {
+        padding: 10px;
+        font-size: 9px;
+    }
+
+    .quote-sticker strong {
+        font-size: 11px;
+    }
+}
+
+/* Accessibility */
+
+.hero-primary-btn:focus-visible,
+.hero-secondary-btn:focus-visible {
+    outline: 3px solid var(--roasted-espresso);
+    outline-offset: 5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .marquee-track {
+        animation: none;
+    }
+
+    .hero-primary-btn,
+    .hero-secondary-btn {
+        transition: none;
+    }
+}
