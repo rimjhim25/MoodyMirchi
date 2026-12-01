@@ -1,52 +1,63 @@
 
-const express = require("express");
-const cors = require("cors");
 require("dotenv").config({
     path: require("path").join(__dirname, ".env")
 });
-console.log("PORT:", process.env.PORT);
 
-console.log(
-    "MONGO_URI loaded:",
-    Boolean(process.env.MONGO_URI)
-);
-
-const uri = process.env.MONGO_URI;
-
-console.log("URI exists:", Boolean(uri));
-console.log("Valid prefix:", uri?.startsWith("mongodb+srv://"));
-console.log("Contains @:", uri?.includes("@"));
-console.log("Contains host:", uri?.includes(".mongodb.net"));
-console.log("Contains placeholder:", uri?.includes("<password>"));
-console.log("Contains spaces:", /\s/.test(uri || ""));
+const express = require("express");
+const cors = require("cors");
+const cookieParser = require("cookie-parser");
 const connectDB = require("./config/db");
 
 const app = express();
 
+// Environment configuration
+const PORT = process.env.PORT || 5000;
+
+// CORS configuration
+app.use(
+    cors({
+        origin: "http://localhost:5173",
+        credentials: true
+    })
+);
+
 // Middleware
-app.use(cors({
-    origin: "http://localhost:5173"
-}));
-
 app.use(express.json());
+app.use(cookieParser());
 
-// API Routes
+// Test route
 app.get("/", (req, res) => {
     res.json({
-        message: "Hey Baddie! MoodyMirchi API is alive."
+        message: "MoodyMirchi API is running 🌶️"
     });
 });
 
-// Server Configuration
-const PORT = process.env.PORT || 5000;
-
-// Start Server
+// Start server
 const startServer = async () => {
-    await connectDB();
 
-    app.listen(PORT, () => {
-        console.log(`MoodyMirchi server running on port ${PORT}`);
-    });
+    try {
+
+        if (!process.env.JWT_SECRET) {
+            throw new Error("JWT_SECRET is missing");
+        }
+
+        await connectDB();
+
+        app.listen(PORT, () => {
+            console.log(
+                `Server running on http://localhost:${PORT}`
+            );
+        });
+
+    } catch (error) {
+
+        console.error(
+            "Server startup failed:",
+            error.message
+        );
+
+        process.exit(1);
+    }
 };
 
 startServer();
