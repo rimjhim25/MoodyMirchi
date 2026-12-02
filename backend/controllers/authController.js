@@ -240,7 +240,44 @@ const loginUser = async (req, res) => {
     }
 };
 
+
+// ========================================
+// GET CURRENT AUTHENTICATED USER
+// GET /api/auth/me
+// ========================================
+
+const getMe = (req, res) => {
+
+    return res.status(200).json({
+        success: true,
+        user: {
+            _id: req.user._id,
+            name: req.user.name,
+            email: req.user.email,
+            role: req.user.role,
+            isOnboarded: req.user.isOnboarded
+        }
+    });
+};
+
+const logoutUser = (req, res) => {
+
+    res.clearCookie("token", {
+        httpOnly: true,
+        secure: process.env.NODE_ENV === "production",
+        sameSite: "lax",
+        path: "/"
+    });
+
+    return res.status(200).json({
+        success: true,
+        message: "Logged out successfully"
+    });
+};
+
 module.exports = {
     registerUser,
-    loginUser
+    loginUser,
+    getMe,
+    logoutUser
 };

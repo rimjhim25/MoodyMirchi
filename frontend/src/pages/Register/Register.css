@@ -1,0 +1,737 @@
+/* ========================================
+   REGISTRATION PAGE
+======================================== */
+
+.register-page {
+    width: 100%;
+    flex: 1;
+    padding: 12px 5% 24px;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.register-page *,
+.register-page *::before,
+.register-page *::after {
+    box-sizing: border-box;
+}
+
+.register-container {
+    width: 100%;
+    max-width: 1320px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 1px solid rgba(43, 27, 23, 0.14);
+    border-radius: 28px;
+    overflow: hidden;
+}
+
+/* ========================================
+   LEFT BRAND PANEL
+======================================== */
+
+.register-brand-panel {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-width: 0;
+    background: #e8eedc;
+    padding: clamp(28px, 4vw, 55px);
+    overflow: hidden;
+}
+
+.register-brand-content {
+    position: relative;
+    z-index: 2;
+}
+
+.register-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.8px;
+    color: var(--roasted-espresso);
+}
+
+.register-brand-content h1 {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: clamp(42px, 4.5vw, 72px);
+    line-height: 1.05;
+    letter-spacing: -2.8px;
+    margin: 24px 0 18px;
+    color: var(--roasted-espresso);
+}
+
+.register-brand-content h1 span {
+    display: block;
+    color: var(--guntur-scarlet);
+    font-style: italic;
+}
+
+.register-brand-content>p {
+    max-width: 340px;
+    color: #66584e;
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* ========================================
+   PRODUCT ART
+======================================== */
+
+.register-art {
+    position: relative;
+    width: 100%;
+    height: 360px;
+    max-width: 400px;
+    margin: 20px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.register-art-oval {
+    position: absolute;
+    width: 72%;
+    height: 88%;
+    background: var(--nimbu-zest);
+    border-radius: 50%;
+    transform: rotate(18deg);
+}
+
+.register-bottle {
+    position: relative;
+    z-index: 2;
+    width: 150px;
+    filter: drop-shadow(14px 20px 14px rgba(43, 27, 23, 0.15));
+}
+
+.register-bottle-cap {
+    width: 88px;
+    height: 48px;
+    background: repeating-linear-gradient(90deg,
+            #2b1b17 0px,
+            #2b1b17 5px,
+            #45332d 5px,
+            #45332d 7px);
+    border-radius: 9px 9px 3px 3px;
+    margin: 0 auto -3px;
+    position: relative;
+    z-index: 2;
+    transform: rotate(-12deg);
+    transform-origin: 50% 240px;
+}
+
+.register-bottle-body {
+    height: 230px;
+    background: linear-gradient(100deg,
+            #e9dfd2,
+            #fffdf7 30%,
+            #fdf8f2 65%,
+            #e7dacc);
+    border: 1px solid rgba(43, 27, 23, 0.15);
+    border-radius: 32px 32px 22px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(-12deg);
+}
+
+.register-bottle-label {
+    width: 88%;
+    background: var(--guntur-scarlet);
+    color: var(--malai-cream);
+    padding: 20px 8px;
+    text-align: center;
+}
+
+.register-bottle-logo {
+    font-family: var(--font-heading);
+    font-size: 29px;
+    font-weight: 600;
+    line-height: 0.95;
+    letter-spacing: -1px;
+}
+
+.register-bottle-logo span {
+    display: block;
+    font-style: italic;
+    color: var(--nimbu-zest);
+}
+
+.register-bottle-line {
+    width: 70%;
+    height: 1px;
+    margin: 13px auto;
+    background: rgba(255, 255, 255, 0.5);
+}
+
+.register-bottle-label small {
+    font-size: 8px;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.register-bottle-label p {
+    font-size: 8px;
+    margin: 6px 0 0;
+}
+
+.register-sparkle {
+    position: absolute;
+    z-index: 3;
+}
+
+.register-sparkle.sparkle-top {
+    top: 24px;
+    right: 8%;
+    color: var(--guntur-scarlet);
+}
+
+.register-sparkle.sparkle-bottom {
+    bottom: 45px;
+    left: 5%;
+    color: #537f40;
+}
+
+.register-round-sticker {
+    position: absolute;
+    bottom: 18px;
+    right: 5%;
+    z-index: 4;
+    width: 105px;
+    height: 105px;
+    border-radius: 50%;
+    border: 1px solid var(--roasted-espresso);
+    background: var(--malai-cream);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    transform: rotate(13deg);
+    box-shadow: 4px 4px 0 var(--roasted-espresso);
+}
+
+.register-round-sticker span {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.7px;
+}
+
+.register-round-sticker strong {
+    font-family: var(--font-heading);
+    font-size: 24px;
+    color: var(--guntur-scarlet);
+}
+
+.register-brand-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.register-quote-sticker {
+    background: var(--malai-cream);
+    border: 1px solid var(--roasted-espresso);
+    padding: 12px 15px;
+    font-size: 10px;
+    letter-spacing: 0.6px;
+    line-height: 1.6;
+    transform: rotate(-3deg);
+    box-shadow: 3px 3px 0 var(--roasted-espresso);
+}
+
+.register-quote-sticker strong {
+    display: block;
+    color: var(--guntur-scarlet);
+}
+
+.register-edition {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    font-weight: 500;
+    color: #66584e;
+}
+
+/* ========================================
+   RIGHT FORM PANEL
+======================================== */
+
+.register-form-panel {
+    min-width: 0;
+    background: var(--malai-cream);
+    padding: clamp(30px, 4vw, 60px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.register-form-wrapper {
+    width: 100%;
+    max-width: 440px;
+}
+
+.register-section-label {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.8px;
+    color: var(--guntur-scarlet);
+    margin-bottom: 15px;
+}
+
+.register-form-heading h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(34px, 3.3vw, 49px);
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -1.8px;
+    margin: 0 0 12px;
+}
+
+.register-form-heading h2 span {
+    font-style: italic;
+    color: var(--guntur-scarlet);
+}
+
+.register-form-heading p {
+    font-size: 14px;
+    color: #79675f;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+    margin-top: 30px;
+}
+
+.register-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.register-field label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--roasted-espresso);
+}
+
+.register-input-wrapper {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 54px;
+    padding: 0 15px;
+    background: #fffdfa;
+    border: 1px solid #dcd2c7;
+    border-radius: 10px;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.register-input-wrapper>svg {
+    color: #8c7a70;
+    flex-shrink: 0;
+}
+
+.register-input-wrapper:focus-within {
+    border-color: #537f40;
+    box-shadow: 0 0 0 3px rgba(127, 176, 105, 0.18);
+}
+
+.register-input-wrapper input {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    padding: 16px 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: var(--font-body);
+    font-size: 14px;
+    color: var(--roasted-espresso);
+}
+
+.register-input-wrapper input::placeholder {
+    color: #8d8077;
+}
+
+.register-password-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 36px;
+    min-height: 40px;
+    padding: 4px;
+    border: none;
+    background: transparent;
+    color: #79675f;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.register-password-toggle:hover {
+    color: var(--roasted-espresso);
+}
+
+/* ========================================
+   VALIDATION
+======================================== */
+
+.register-input-wrapper.has-error {
+    border-color: var(--guntur-scarlet);
+}
+
+.register-error {
+    display: flex;
+    align-items: flex-start;
+    gap: 5px;
+    font-size: 12px;
+    line-height: 1.5;
+    color: var(--guntur-scarlet);
+    margin: 0;
+}
+
+.register-error svg {
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+/* ========================================
+   PASSWORD STRENGTH
+======================================== */
+
+.register-strength {
+    background: #f1eee7;
+    border-radius: 9px;
+    padding: 12px;
+}
+
+.strength-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 11px;
+    color: #79675f;
+}
+
+.strength-heading strong {
+    color: var(--roasted-espresso);
+}
+
+.strength-bars {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+    margin: 10px 0;
+}
+
+.strength-bars span {
+    height: 4px;
+    background: #ddd7ce;
+    border-radius: 10px;
+}
+
+.strength-bars.score-1 .active {
+    background: var(--guntur-scarlet);
+}
+
+.strength-bars.score-2 .active {
+    background: #d99c29;
+}
+
+.strength-bars.score-3 .active {
+    background: #94a95d;
+}
+
+.strength-bars.score-4 .active {
+    background: #537f40;
+}
+
+.strength-rules {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 7px;
+}
+
+.strength-rule {
+    display: flex;
+    align-items: flex-start;
+    gap: 5px;
+    font-size: 10px;
+    line-height: 1.4;
+    color: #79675f;
+}
+
+.strength-rule svg {
+    flex-shrink: 0;
+    opacity: 0.35;
+}
+
+.strength-rule.valid {
+    color: #416b32;
+}
+
+.strength-rule.valid svg {
+    opacity: 1;
+}
+
+/* ========================================
+   SUBMIT BUTTON
+======================================== */
+
+.register-submit-btn {
+    width: 100%;
+    min-height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    background: var(--nimbu-zest);
+    color: var(--roasted-espresso);
+    border: 1px solid var(--roasted-espresso);
+    border-radius: 10px;
+    padding: 16px 20px;
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 3px 3px 0 var(--roasted-espresso);
+    margin-top: 5px;
+    transition: background 0.2s ease;
+}
+
+.register-submit-btn:hover {
+    background: #efdf24;
+}
+
+.register-preview-success {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 13px;
+    border-radius: 9px;
+    background: #e8eedc;
+    color: #416b32;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.register-preview-success svg {
+    flex-shrink: 0;
+}
+
+.register-preview-success p {
+    margin: 0;
+}
+
+.register-login-link {
+    margin: 25px 0;
+    font-size: 13px;
+    color: #79675f;
+    text-align: center;
+}
+
+.register-login-link a {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    color: var(--guntur-scarlet);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.register-login-link a:hover {
+    text-decoration: underline;
+}
+
+.register-bottom-note {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    font-size: 11px;
+    color: #79675f;
+    border-top: 1px solid #e4dcd2;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.register-bottom-note svg {
+    color: #537f40;
+    flex-shrink: 0;
+}
+
+/* ========================================
+   TABLET RESPONSIVENESS
+======================================== */
+
+@media (max-width: 1024px) {
+
+    .register-page {
+        padding: 10px 4% 20px;
+    }
+
+    .register-brand-panel {
+        padding: 30px;
+    }
+
+    .register-form-panel {
+        padding: 32px;
+    }
+
+    .register-brand-content h1 {
+        font-size: clamp(36px, 5vw, 50px);
+        letter-spacing: -1.8px;
+    }
+
+    .register-art {
+        height: 320px;
+    }
+
+    .register-round-sticker {
+        width: 90px;
+        height: 90px;
+        right: 0;
+    }
+
+    .strength-rules {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 768px) {
+
+    .register-container {
+        grid-template-columns: 1fr;
+        max-width: 560px;
+        border-radius: 20px;
+    }
+
+    .register-page {
+        padding: 8px 4% 16px;
+    }
+
+    .register-brand-panel {
+        padding: 28px;
+    }
+
+    .register-brand-content h1 {
+        font-size: clamp(34px, 7vw, 46px);
+        margin: 15px 0 12px;
+    }
+
+    .register-brand-content p {
+        font-size: 13px;
+    }
+
+    .register-art {
+        display: none;
+    }
+
+    .register-brand-bottom {
+        margin-top: 22px;
+    }
+
+    .register-edition {
+        display: none;
+    }
+
+    .register-quote-sticker {
+        font-size: 9px;
+        padding: 8px 12px;
+    }
+
+    .register-quote-sticker strong {
+        display: inline;
+    }
+
+    .register-form-panel {
+        padding: 32px 25px;
+    }
+
+    .register-form-heading h2 {
+        font-size: 36px;
+    }
+
+    .register-form {
+        margin-top: 25px;
+        gap: 17px;
+    }
+
+    .register-input-wrapper input {
+        font-size: 16px;
+    }
+
+    .strength-rules {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* SMALL MOBILE DEVICES */
+
+@media (max-width: 380px) {
+
+    .register-brand-panel {
+        padding: 23px 20px;
+    }
+
+    .register-form-panel {
+        padding: 27px 18px;
+    }
+
+    .register-form-heading h2 {
+        font-size: 30px;
+    }
+
+    .register-brand-content h1 {
+        font-size: 32px;
+    }
+
+    .register-input-wrapper {
+        padding: 0 10px;
+        gap: 8px;
+    }
+
+    .strength-rules {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .register-page *,
+    .register-page *::before,
+    .register-page *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .register-bottle {
+        transform: none !important;
+    }
+}

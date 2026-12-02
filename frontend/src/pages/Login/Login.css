@@ -1,0 +1,702 @@
+/* ========================================
+   LOGIN PAGE
+======================================== */
+
+.login-page {
+    width: 100%;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 12px 5% 24px;
+    box-sizing: border-box;
+}
+
+.login-page *,
+.login-page *::before,
+.login-page *::after {
+    box-sizing: border-box;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 1320px;
+    min-height: 650px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 1px solid rgba(43, 27, 23, 0.14);
+    border-radius: 28px;
+    overflow: hidden;
+}
+
+/* ========================================
+   LEFT FORM PANEL
+======================================== */
+
+.login-form-panel {
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: clamp(30px, 5vw, 70px);
+    background: var(--malai-cream);
+}
+
+.login-form-wrapper {
+    width: 100%;
+    max-width: 420px;
+}
+
+.login-section-label {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: var(--guntur-scarlet);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.8px;
+}
+
+.login-form-heading h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(42px, 4.5vw, 66px);
+    font-weight: 600;
+    line-height: 1.05;
+    letter-spacing: -2.5px;
+    color: var(--roasted-espresso);
+    margin: 0 0 18px;
+}
+
+.login-form-heading h1 span {
+    display: block;
+    color: var(--guntur-scarlet);
+    font-style: italic;
+}
+
+.login-form-heading p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #79675f;
+    margin: 0;
+    max-width: 330px;
+}
+
+/* ========================================
+   LOGIN FORM
+======================================== */
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+    margin-top: 35px;
+}
+
+.login-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    min-width: 0;
+}
+
+.login-field label {
+    color: var(--roasted-espresso);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.login-input-wrapper {
+    width: 100%;
+    min-height: 56px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 15px;
+    border: 1px solid #dcd2c7;
+    border-radius: 10px;
+    background: #fffdfa;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.login-input-wrapper>svg {
+    color: #8c7a70;
+    flex-shrink: 0;
+}
+
+.login-input-wrapper:focus-within {
+    border-color: #537f40;
+    box-shadow: 0 0 0 3px rgba(127, 176, 105, 0.18);
+}
+
+.login-input-wrapper input {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    padding: 16px 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: var(--font-body);
+    font-size: 14px;
+    color: var(--roasted-espresso);
+}
+
+.login-input-wrapper input::placeholder {
+    color: #8d8077;
+}
+
+.login-password-toggle {
+    min-width: 36px;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4px;
+    border: none;
+    background: transparent;
+    color: #79675f;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.login-password-toggle:hover {
+    color: var(--roasted-espresso);
+}
+
+/* ========================================
+   VALIDATION
+======================================== */
+
+.login-input-wrapper.has-error {
+    border-color: var(--guntur-scarlet);
+}
+
+.login-error {
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+    font-size: 12px;
+    line-height: 1.5;
+    color: var(--guntur-scarlet);
+    margin: 0;
+}
+
+.login-error svg {
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+/* ========================================
+   SUBMIT BUTTON
+======================================== */
+
+.login-submit-btn {
+    width: 100%;
+    min-height: 57px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 16px 20px;
+    margin-top: 5px;
+    background: var(--nimbu-zest);
+    color: var(--roasted-espresso);
+    border: 1px solid var(--roasted-espresso);
+    border-radius: 10px;
+    box-shadow: 3px 3px 0 var(--roasted-espresso);
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.login-submit-btn:hover {
+    background: #efdf24;
+}
+
+.login-preview-success {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    background: #e8eedc;
+    color: #416b32;
+    border-radius: 9px;
+    padding: 13px;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.login-preview-success p {
+    margin: 0;
+}
+
+.login-preview-success svg {
+    flex-shrink: 0;
+}
+
+.login-register-link {
+    margin: 28px 0;
+    font-size: 13px;
+    color: #79675f;
+    text-align: center;
+}
+
+.login-register-link a {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    color: var(--guntur-scarlet);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.login-register-link a:hover {
+    text-decoration: underline;
+}
+
+.login-bottom-note {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding-top: 22px;
+    border-top: 1px solid #e4dcd2;
+    font-size: 12px;
+    color: #79675f;
+    text-align: center;
+}
+
+.login-bottom-note svg {
+    color: #537f40;
+    flex-shrink: 0;
+}
+
+/* ========================================
+   RIGHT BRAND PANEL
+======================================== */
+
+.login-brand-panel {
+    position: relative;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: #f4e9c5;
+    padding: clamp(30px, 4vw, 55px);
+    overflow: hidden;
+}
+
+.login-brand-content {
+    position: relative;
+    z-index: 2;
+}
+
+.login-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.8px;
+    color: var(--roasted-espresso);
+}
+
+.login-brand-content h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(36px, 4.1vw, 65px);
+    font-weight: 600;
+    line-height: 1.06;
+    letter-spacing: -2.5px;
+    color: var(--roasted-espresso);
+    margin: 23px 0 18px;
+}
+
+.login-brand-content h2 span {
+    display: block;
+    font-style: italic;
+    color: var(--guntur-scarlet);
+}
+
+.login-brand-content p {
+    max-width: 340px;
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #66584e;
+}
+
+/* ========================================
+   PRODUCT ARTWORK
+======================================== */
+
+.login-art {
+    position: relative;
+    width: 100%;
+    max-width: 440px;
+    height: 340px;
+    margin: 25px auto;
+}
+
+.login-art-oval {
+    position: absolute;
+    width: 76%;
+    height: 94%;
+    top: 3%;
+    left: 12%;
+    background: var(--kaccha-aam);
+    border-radius: 50%;
+    transform: rotate(20deg);
+}
+
+.login-sparkle {
+    position: absolute;
+    z-index: 4;
+}
+
+.login-sparkle-top {
+    top: 5px;
+    right: 5%;
+    color: var(--guntur-scarlet);
+}
+
+.login-sparkle-bottom {
+    bottom: 70px;
+    left: 2%;
+    color: var(--nimbu-zest);
+}
+
+/* MOISTURIZER JAR */
+
+.login-jar-float {
+    position: absolute;
+    width: 155px;
+    left: 14%;
+    bottom: 65px;
+    z-index: 3;
+}
+
+.login-jar {
+    transform: rotate(-13deg);
+    filter: drop-shadow(10px 15px 10px rgba(43, 27, 23, 0.18));
+}
+
+.login-jar-cap {
+    width: 100%;
+    height: 36px;
+    border-radius: 9px 9px 4px 4px;
+    background: repeating-linear-gradient(90deg,
+            #2b1b17 0px,
+            #2b1b17 5px,
+            #45332d 5px,
+            #45332d 7px);
+}
+
+.login-jar-body {
+    width: 94%;
+    height: 135px;
+    margin: -2px auto 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(43, 27, 23, 0.16);
+    border-radius: 5px 5px 20px 20px;
+    background: linear-gradient(100deg,
+            #e9dfd2,
+            #fffdf7 30%,
+            #fdf8f2 65%,
+            #e7dacc);
+}
+
+.login-jar-label {
+    width: 100%;
+    padding: 16px 5px;
+    background: var(--nimbu-zest);
+    text-align: center;
+    color: var(--roasted-espresso);
+}
+
+.login-product-logo {
+    font-family: var(--font-heading);
+    font-size: 27px;
+    font-weight: 600;
+    letter-spacing: -1px;
+    line-height: 0.95;
+}
+
+.login-product-logo span {
+    display: block;
+    font-style: italic;
+    color: var(--guntur-scarlet);
+}
+
+.login-jar-label small,
+.login-serum-label small {
+    display: block;
+    margin-top: 12px;
+    font-size: 7px;
+    letter-spacing: 0.7px;
+    font-weight: 600;
+}
+
+/* SERUM BOTTLE */
+
+.login-serum-float {
+    position: absolute;
+    width: 110px;
+    right: 17%;
+    top: 28px;
+    z-index: 2;
+}
+
+.login-serum {
+    transform: rotate(15deg);
+    filter: drop-shadow(12px 17px 10px rgba(43, 27, 23, 0.18));
+}
+
+.login-serum-cap {
+    width: 65px;
+    height: 58px;
+    margin: 0 auto -3px;
+    border-radius: 16px 16px 4px 4px;
+    background: linear-gradient(90deg,
+            #2b1b17,
+            #4d3931,
+            #2b1b17);
+}
+
+.login-serum-body {
+    height: 200px;
+    border: 1px solid rgba(43, 27, 23, 0.16);
+    border-radius: 25px 25px 18px 18px;
+    background: linear-gradient(100deg,
+            #e9dfd2,
+            #fffdf7 30%,
+            #fdf8f2 65%,
+            #e7dacc);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-serum-label {
+    width: 100%;
+    padding: 20px 5px;
+    background: var(--guntur-scarlet);
+    color: var(--malai-cream);
+    text-align: center;
+}
+
+.login-serum-label .login-product-logo {
+    font-size: 22px;
+}
+
+.login-serum-label .login-product-logo span {
+    color: var(--nimbu-zest);
+}
+
+/* ARTWORK STICKER */
+
+.login-art-sticker {
+    position: absolute;
+    right: 0;
+    bottom: 14px;
+    z-index: 5;
+    padding: 13px 20px;
+    border: 1px solid var(--roasted-espresso);
+    border-radius: 3px;
+    background: var(--malai-cream);
+    box-shadow: 4px 4px 0 var(--roasted-espresso);
+    transform: rotate(8deg);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.7px;
+    text-align: center;
+}
+
+.login-art-sticker strong {
+    display: block;
+    margin-top: 3px;
+    color: var(--guntur-scarlet);
+    font-size: 14px;
+}
+
+.login-brand-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(43, 27, 23, 0.15);
+    color: #66584e;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* ========================================
+   TABLET RESPONSIVENESS
+======================================== */
+
+@media (max-width: 1024px) {
+
+    .login-page {
+        padding: 10px 4% 20px;
+    }
+
+    .login-container {
+        min-height: 600px;
+    }
+
+    .login-form-panel {
+        padding: 32px;
+    }
+
+    .login-brand-panel {
+        padding: 30px;
+    }
+
+    .login-brand-content h2 {
+        font-size: clamp(34px, 4.5vw, 48px);
+        letter-spacing: -1.5px;
+    }
+
+    .login-art {
+        height: 300px;
+    }
+
+    .login-jar-float {
+        width: 130px;
+        left: 8%;
+        bottom: 55px;
+    }
+
+    .login-jar-body {
+        height: 115px;
+    }
+
+    .login-serum-float {
+        width: 95px;
+        right: 12%;
+        top: 18px;
+    }
+
+    .login-serum-body {
+        height: 170px;
+    }
+
+    .login-product-logo {
+        font-size: 23px;
+    }
+
+    .login-art-sticker {
+        padding: 10px 14px;
+    }
+}
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 768px) {
+
+    .login-page {
+        padding: 8px 4% 16px;
+    }
+
+    .login-container {
+        grid-template-columns: 1fr;
+        max-width: 560px;
+        min-height: auto;
+        border-radius: 20px;
+    }
+
+    .login-form-panel {
+        padding: 38px 25px;
+    }
+
+    .login-form-heading h1 {
+        font-size: 46px;
+        letter-spacing: -1.8px;
+    }
+
+    .login-form-heading p {
+        font-size: 14px;
+    }
+
+    .login-form {
+        margin-top: 28px;
+        gap: 20px;
+    }
+
+    .login-input-wrapper input {
+        font-size: 16px;
+    }
+
+    .login-brand-panel {
+        padding: 28px;
+    }
+
+    .login-brand-content h2 {
+        font-size: 36px;
+        margin: 15px 0 12px;
+    }
+
+    .login-brand-content p {
+        font-size: 13px;
+    }
+
+    .login-art {
+        display: none;
+    }
+
+    .login-brand-bottom {
+        margin-top: 20px;
+        font-size: 9px;
+    }
+}
+
+/* SMALL MOBILE DEVICES */
+
+@media (max-width: 380px) {
+
+    .login-form-panel {
+        padding: 30px 18px;
+    }
+
+    .login-form-heading h1 {
+        font-size: 39px;
+    }
+
+    .login-brand-panel {
+        padding: 24px 20px;
+    }
+
+    .login-brand-content h2 {
+        font-size: 31px;
+    }
+
+    .login-input-wrapper {
+        padding: 0 10px;
+        gap: 8px;
+    }
+
+    .login-submit-btn {
+        padding: 15px;
+        font-size: 14px;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .login-page *,
+    .login-page *::before,
+    .login-page *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}

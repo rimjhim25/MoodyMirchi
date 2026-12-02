@@ -1,3 +1,5 @@
+import useAuth from "../hooks/useAuth";
+import getAuthRedirect from "../utils/getAuthRedirect";
 
 import { useState } from "react";
 import { Link } from "react-router-dom";
@@ -5,6 +7,11 @@ import { ArrowUpRight, Menu, X } from "lucide-react";
 import "./Navbar.css";
 
 const Navbar = () => {
+    const {
+        user,
+        isAuthenticated,
+        isInitializing
+    } = useAuth();
 
     const [isOpen, setIsOpen] = useState(false);
 
@@ -61,6 +68,12 @@ const Navbar = () => {
                     aria-expanded={isOpen}
                     aria-controls="navbar-links"
                 >
+                    {isInitializing
+                        ? "Please wait..."
+                        : isAuthenticated
+                            ? "My Skin Era"
+                            : "Get Glowing"
+                    }
                     {isOpen ? <X size={28} /> : <Menu size={28} />}
                 </button>
 
